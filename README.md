@@ -416,7 +416,7 @@ GitHub:
 https://github.com/AsthaSingh29
 
 LinkedIn:
-(Add your LinkedIn profile)
+https://www.linkedin.com/in/astha-singh-a54b6a2ba/
 
 ---
 
